@@ -1,8 +1,8 @@
-# Hi, I'm Anuj Chouhan 👋
+﻿# Hi, I'm Anuj Chouhan ðŸ‘‹
 
 Student at **UPES** building full-stack web apps, Java desktop tools and deep learning projects.
 
-**Tech I use:** React · TypeScript · Material UI · ASP.NET Core (C#) · MySQL · Java (Swing) · Python · PyTorch · Jupyter
+**Tech I use:** React Â· TypeScript Â· Material UI Â· ASP.NET Core (C#) Â· MySQL Â· Java (Swing) Â· Python Â· PyTorch Â· Jupyter
 
 ## Projects
 
@@ -12,7 +12,8 @@ Student at **UPES** building full-stack web apps, Java desktop tools and deep le
 | [Smart Parking Predictor](https://github.com/canuj8415/Smart-Parking-Predictor) | Parking occupancy and vehicle-flow prediction with an image pipeline, LSTM forecasting and a desktop app | Python, PyTorch, Faster/Mask R-CNN, Jupyter |
 | [Smart Study Planner](https://github.com/canuj8415/Study-Planner-) | Desktop planner to prioritise, search and track study tasks | Java, Swing |
 | [Banking System](https://github.com/canuj8415/Banking-System) | OOAD design: UML class diagrams plus a tested Python object model | Python, UML, draw.io |
+| [Command Deck](https://github.com/canuj8415/command-deck) | Claude Code plugin with a live session diagram, task plan and progress, team controls and auto model routing, plus the skill-conductor skill | TypeScript, React (Ink), Claude Code plugins |
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/anuj-chouhan-713357305) · canuj8415@gmail.com
+[LinkedIn](https://www.linkedin.com/in/anuj-chouhan-713357305) Â· canuj8415@gmail.com
