@@ -1,4 +1,4 @@
-﻿# Hi, I'm Anuj Chouhan ðŸ‘‹
+# Hi, I'm Anuj Chouhan ðŸ‘‹
 
 Student at **UPES** building full-stack web apps, Java desktop tools and deep learning projects.
 
@@ -10,6 +10,7 @@ Student at **UPES** building full-stack web apps, Java desktop tools and deep le
 |---|---|---|
 | [Car Rental](https://github.com/canuj8415/Car-rental) | Car rental & fleet booking system with customer, vendor and admin portals | React, TypeScript, ASP.NET Core 9, MySQL, JWT |
 | [Smart Parking Predictor](https://github.com/canuj8415/Smart-Parking-Predictor) | Parking occupancy and vehicle-flow prediction with an image pipeline, LSTM forecasting and a desktop app | Python, PyTorch, Faster/Mask R-CNN, Jupyter |
+| [DocuVision AI](https://github.com/canuj8415/DocuVisionAI) | Reads forms, invoices and receipts: document classification, layout detection, segmentation, OCR, reading order and field extraction, as a local web app | Python, PyTorch, Faster R-CNN, U-Net, PaddleOCR, BERT, Streamlit |
 | [Smart Study Planner](https://github.com/canuj8415/Study-Planner-) | Desktop planner to prioritise, search and track study tasks | Java, Swing |
 | [Banking System](https://github.com/canuj8415/Banking-System) | OOAD design: UML class diagrams plus a tested Python object model | Python, UML, draw.io |
 | [Command Deck](https://github.com/canuj8415/command-deck) | Claude Code plugin with a live session diagram, task plan and progress, team controls and auto model routing, plus the skill-conductor skill | TypeScript (TSX), Claude Code plugin |
